@@ -4,11 +4,15 @@
 <h2>Sobre mi 😃</h2>
 <!--Intro start-->
 <p align="left">
-🎓 Estudiante avanzado de la carrera Ingenieria en sistemas de informacion.
+🎓 Estudiante de 5to año de la carrera Ingenieria en sistemas de informacion, en la UTN Facultad Regional de Villa Maria, Cordoba.
 
-💻 Desarrollador Full-Stack con experiencia de desarrollo en proyectos personales y academicos, especialmente enfocados en aplicaciones web, utilizando tecnologias como javascript con react y python con django 
+💻 Desarrollador Full-Stack con experiencia en el desarrollo de aplicaciones web, participando activamente en proyectos y creando soluciones de forma continua.
 
 📫 Contacto: **marco.cba2@gmail.com**
+
+<p align="center">
+  🔗 <a href="https://marco-cordoba-portafolio.vercel.app/" target="_blank"><b>Ver mi Portfolio</b></a>
+</p>
 <!--Intro end-->
   </p>
 <br>
@@ -22,7 +26,7 @@
 <!--tech stack icons-->
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,django,css,html,js,react,postgres,git,github,docker,vscode,bash,linux,notion&perline=12" />
+    <img src="https://skillicons.dev/icons?i=py,django,html,css,js,ts,react,nestjs,nodejs,postgres,git,github,docker,bash,linux,notion&perline=12" />
   </a>
 </p>
 <br>
