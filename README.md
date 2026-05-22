@@ -1,34 +1,63 @@
-<h1 align="center">Hola 👋  soy Marco Cordoba ✨ </h1> 
-<p align="left">
-<br>
-<h2>Sobre mi 😃</h2>
-<!--Intro start-->
-<p align="left">
-🎓 Estudiante de 5to año de la carrera Ingenieria en sistemas de informacion, en la UTN Facultad Regional de Villa Maria, Cordoba.
+<div align="center">
 
-💻 Desarrollador Full-Stack con experiencia en el desarrollo de aplicaciones web, participando activamente en proyectos y creando soluciones de forma continua.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Marco%20C%C3%B3rdoba&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Ingeniería%20en%20Sistemas&descAlignY=56&descAlign=50" />
 
-📫 Contacto: **marco.cba2@gmail.com**
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+%F0%9F%9A%80;UTN+FRVM+%E2%80%94+5to+A%C3%B1o;Python+%7C+TypeScript+%7C+React;Construyendo+soluciones+web+%F0%9F%92%BB)](https://git.io/typing-svg)
 
-<p align="center">
-  🔗 <a href="https://marco-cordoba-portafolio.vercel.app/" target="_blank"><b>Ver mi Portfolio</b></a>
-</p>
-<!--Intro end-->
-  </p>
-<br>
-<h2>Mis redes</h2>
-<a href="https://www.linkedin.com/in/marco-cordoba-793011172/" target="blank"><img align="center" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://www.instagram.com/marco_cordoba3/" target="blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-<a href = "https://x.com/Marco_Cordoba3" target="blank"><img align="center" src= "https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"  /></a>
-  </p>
+</div>
 
-<h2 >Tecnologías conocidas👨🏻‍💻</h2>
-<!--tech stack icons-->
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,django,html,css,js,ts,react,nestjs,nodejs,postgres,git,github,docker,bash,linux,notion&perline=12" />
-  </a>
-</p>
-<br>
+---
 
+## 👨‍💻 Sobre mí
+🎓  5to año · Ingeniería en Sistemas de Información · UTN FRVM, Córdoba
+💼  Full-Stack Developer · Desarrollo de aplicaciones web
+🌍  Villa María, Córdoba, Argentina
+📫  marco.cba2@gmail.com
+🌐  marco-cordoba-portafolio.vercel.app
 
+---
+
+## 🌐 Contacto
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-cordoba-793011172/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/marco_cordoba3/)
+[![Twitter / X](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Marco_Cordoba3)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23FF5722.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://marco-cordoba-portafolio.vercel.app/)
+
+</div>
+
+---
+
+## 🛠️ Stack Tecnológico
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,django,html,css,js,ts,react,nestjs,nodejs,postgres,git,github,docker,bash,linux,notion&perline=8" />
+</div>
+
+---
+
+## 🏆 Trofeos GitHub
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=MarcoCordoba&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=4" />
+</div>
+
+---
+
+## 📊 Estadísticas
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MarcoCordoba&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MarcoCordoba&theme=tokyo-night&hide_border=true&area=true" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
+</div>
