@@ -1,43 +1,37 @@
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Marco%20C%C3%B3rdoba&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20Ingenier%C3%ADa%20en%20Sistemas&descAlignY=56&descAlign=50" />
+<p align="center">
+  <img src="assets/portada.svg" width="830" alt="Marco Córdoba, desarrollador Full Stack y Mobile" />
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+%F0%9F%9A%80;UTN+FRVM+%E2%80%94+5to+A%C3%B1o;Python+%7C+TypeScript+%7C+React;Construyendo+soluciones+web+%F0%9F%92%BB)](https://git.io/typing-svg)
+<p align="center">
+  <img src="assets/sobre-mi.svg" width="551" alt="Sobre mí: Ingeniería en Sistemas en UTN FRVM, cursada finalizada. Hago apps web, apps mobile, APIs e integraciones con IA." />
+  <img src="assets/ubicacion.svg" width="275" alt="Villa María, Córdoba, Argentina" />
+</p>
 
-</div>
+<p align="center"><img src="assets/titulo-proyectos.svg" width="830" alt="Proyectos" /></p>
 
----
+<p align="center">
+  <a href="https://alquifly.vercel.app/"><img src="assets/proyecto-alquifly.svg" width="413" alt="Alquifly: administración de alquileres temporales" /></a>
+  <a href="https://marco-cordoba-portafolio.vercel.app/projects"><img src="assets/proyecto-urbancheck.svg" width="413" alt="UrbanCheck: gestión de reclamos urbanos, en desarrollo" /></a>
+  <a href="https://chat-bot-gastos-frontend.vercel.app/"><img src="assets/proyecto-gastobot.svg" width="413" alt="GastoBot: gastos por Telegram con IA" /></a>
+  <a href="https://marco-cordoba-portafolio.vercel.app/projects"><img src="assets/proyecto-apptime.svg" width="413" alt="AppTime: bienestar digital para Android" /></a>
+</p>
 
-## 👨‍💻 Sobre mí
+<p align="center"><img src="assets/titulo-tecnologias.svg" width="830" alt="Tecnologías" /></p>
 
-🎓  5to año · Ingeniería en Sistemas de Información · UTN FRVM, Córdoba
-💼  Full-Stack Developer · Desarrollo de aplicaciones web
-🌍  Villa María, Córdoba, Argentina
-📫  marco.cba2@gmail.com
-🌐  marco-cordoba-portafolio.vercel.app
+<p align="center">
+  <img src="assets/tecnologias.svg" width="830" alt="JavaScript, TypeScript, React, React Native, Kotlin, Jetpack Compose, Tailwind, Expo, NestJS, Node.js, Python, Django, PostgreSQL, Supabase, Docker y Git" />
+</p>
 
----
+<p align="center"><img src="assets/titulo-contacto.svg" width="830" alt="Contacto" /></p>
 
-## 🌐 Contacto
+<p align="center">
+  <a href="https://marco-cordoba-portafolio.vercel.app/"><img src="assets/boton-portfolio.svg" width="162" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/marco-cordoba-793011172/"><img src="assets/boton-linkedin.svg" width="162" alt="LinkedIn" /></a>
+  <a href="mailto:marco.cba2@gmail.com"><img src="assets/boton-email.svg" width="162" alt="Email: marco.cba2@gmail.com" /></a>
+  <a href="https://www.instagram.com/marco_cordoba3/"><img src="assets/boton-instagram.svg" width="162" alt="Instagram" /></a>
+  <a href="https://x.com/Marco_Cordoba3"><img src="assets/boton-x.svg" width="162" alt="X" /></a>
+</p>
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-cordoba-793011172/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/marco_cordoba3/)
-[![Twitter / X](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/Marco_Cordoba3)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23FF5722.svg?style=for-the-badge&logo=google-chrome&logoColor=white)](https://marco-cordoba-portafolio.vercel.app/)
-
-</div>
-
----
-
-## 🛠️ Stack Tecnológico
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,django,html,css,js,ts,react,nestjs,nodejs,postgres,git,github,docker,bash,linux,notion&perline=8" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" />
-</div>
+<p align="center">
+  <img src="assets/cierre.svg" width="830" alt="¿Tenés una idea? Hablemos." />
+</p>
