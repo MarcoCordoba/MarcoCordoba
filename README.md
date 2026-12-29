@@ -27,7 +27,7 @@
 <p align="center">
   <a href="https://marco-cordoba-portafolio.vercel.app/"><img src="assets/boton-portfolio.svg" width="162" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/marco-cordoba-793011172/"><img src="assets/boton-linkedin.svg" width="162" alt="LinkedIn" /></a>
-  <a href="mailto:marco.cba2@gmail.com"><img src="assets/boton-email.svg" width="162" alt="Email: marco.cba2@gmail.com" /></a>
+  <a href="mailto:marco.cba2@gmail.com"><img src="assets/boton-correo.svg" width="162" alt="Email: marco.cba2@gmail.com" /></a>
   <a href="https://www.instagram.com/marco_cordoba3/"><img src="assets/boton-instagram.svg" width="162" alt="Instagram" /></a>
   <a href="https://x.com/Marco_Cordoba3"><img src="assets/boton-x.svg" width="162" alt="X" /></a>
 </p>

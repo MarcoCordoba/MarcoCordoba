@@ -48,7 +48,7 @@ PROYECTOS = [
 ]
 
 BOTONES = [("portfolio", "Portfolio", None, "#60a5fa"), ("linkedin", "LinkedIn", "linkedin", "#4a9eea"),
-           ("email", "Email", "gmail", "#f87171"), ("instagram", "Instagram", "instagram", "#f472b6"),
+           ("correo", "Email", "gmail", "#f87171"), ("instagram", "Instagram", "instagram", "#f472b6"),
            ("x", "X", "x", "#e2e8f0")]
 
 # ------------------------------------------------------------------ utilidades
@@ -218,7 +218,7 @@ def proyecto(clave, nombre, desc, techs, accion, color):
 def boton(clave, texto, ic, color):
     w, h = 230, 76
     dib = icono(ic, 28, 25, 26, color) if ic else f'<g fill="none" stroke="{color}" stroke-width="2.2"><circle cx="41" cy="38" r="12"/><ellipse cx="41" cy="38" rx="5" ry="12"/><path d="M29 38h24"/></g>'
-    guardar("boton-" + clave, w, h, texto, ".br{animation:br 5s ease-in-out infinite}@keyframes br{0%,60%{transform:translateX(-120px)}100%{transform:translateX(330px)}}", f'''<defs><clipPath id="r"><rect width="{w}" height="{h}" rx="20"/></clipPath></defs><g clip-path="url(#r)"><rect width="{w}" height="{h}" fill="#111a33"/><rect class="br" y="-20" width="50" height="120" fill="{color}" opacity=".22" transform="skewX(-20)"/></g>
+    guardar("boton-" + clave, w, h, texto, ".br{animation:br 5s ease-in-out infinite}@keyframes br{0%,60%{transform:translateX(-120px)}100%{transform:translateX(330px)}}", f'''<defs><linearGradient id="luz"><stop stop-color="{color}" stop-opacity="0"/><stop offset=".5" stop-color="{color}" stop-opacity=".28"/><stop offset="1" stop-color="{color}" stop-opacity="0"/></linearGradient><clipPath id="r"><rect width="{w}" height="{h}" rx="20"/></clipPath></defs><g clip-path="url(#r)"><rect width="{w}" height="{h}" fill="#111a33"/><g transform="skewX(-20)"><rect class="br" y="-20" width="90" height="120" fill="url(#luz)"/></g></g>
 <rect x="1" y="1" width="{w-2}" height="{h-2}" rx="19" fill="none" stroke="{color}" stroke-opacity=".6" stroke-width="2"/>{dib}<text class="b" x="70" y="46" font-size="24" fill="{TEXTO}">{texto}</text>''', ("body",))
 
 def titulo(clave, texto):
